@@ -18,8 +18,8 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.27
 	webtyp.com/orm v0.12.42
-	webtyp.com/router v0.5.11
-	webtyp.com/server v0.2.146
+	webtyp.com/router v0.5.13
+	webtyp.com/server v0.2.147
 	webtyp.com/sqlite v0.3.44
 	webtyp.com/unixid v0.3.4
 )
