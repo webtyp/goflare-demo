@@ -17,7 +17,7 @@ require (
 	webtyp.com/js v0.1.9
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.27
-	webtyp.com/orm v0.12.42
+	webtyp.com/orm v0.12.45
 	webtyp.com/router v0.5.13
 	webtyp.com/server v0.2.147
 	webtyp.com/sqlite v0.3.44
