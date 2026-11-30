@@ -54,7 +54,7 @@ require (
 	webtyp.com/components v0.8.80 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.20 // indirect
+	webtyp.com/crud v0.0.21 // indirect
 	webtyp.com/crypto v0.0.33 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
