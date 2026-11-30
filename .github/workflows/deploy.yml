@@ -17,13 +17,13 @@ jobs:
       - name: Setup Go
         uses: actions/setup-go@v6
         with:
-          go-version: '1.26.8'
+          go-version: '1.27.4'
 
       - name: Install goflare
         # Pre-built binary from GitHub Releases (~2-5s vs ~30-90s for go install).
         # Version read from go.mod — no hardcoding here.
         run: |
-          curl -fsSL https://github.com/webtyp/goflare/releases/download/v0.5.47/goflare-linux-amd64 -o /usr/local/bin/goflare
+          curl -fsSL https://github.com/webtyp/goflare/releases/download/v0.5.88/goflare-linux-amd64 -o /usr/local/bin/goflare
           chmod +x /usr/local/bin/goflare
 
       - name: Build
