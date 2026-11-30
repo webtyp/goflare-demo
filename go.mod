@@ -1,27 +1,27 @@
 module webtyp.com/goflare-demo
 
-go 1.26.8
+go 1.27.4
 
 require (
-	webtyp.com/cloudflare v0.0.39
-	webtyp.com/css v0.4.30
-	webtyp.com/ddl v0.0.46
+	webtyp.com/cloudflare v0.0.93
+	webtyp.com/css v0.4.34
+	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
-	webtyp.com/env v0.1.3
-	webtyp.com/fetch v0.1.30
-	webtyp.com/fmt v1.0.3
-	webtyp.com/form v0.4.72
-	webtyp.com/goflare v0.5.47
-	webtyp.com/html v0.0.30
-	webtyp.com/input v0.2.4
-	webtyp.com/js v0.1.8
+	webtyp.com/env v0.1.5
+	webtyp.com/fetch v0.1.33
+	webtyp.com/fmt v1.0.4
+	webtyp.com/form v0.4.77
+	webtyp.com/goflare v0.5.88
+	webtyp.com/html v0.0.35
+	webtyp.com/input v0.2.8
+	webtyp.com/js v0.1.9
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.27
-	webtyp.com/orm v0.12.28
-	webtyp.com/router v0.4.19
-	webtyp.com/server v0.2.119
-	webtyp.com/sqlite v0.3.26
-	webtyp.com/unixid v0.3.1
+	webtyp.com/orm v0.12.42
+	webtyp.com/router v0.5.11
+	webtyp.com/server v0.2.145
+	webtyp.com/sqlite v0.3.44
+	webtyp.com/unixid v0.3.4
 )
 
 require (
@@ -35,13 +35,13 @@ require (
 	github.com/ncruces/go-strftime v1.0.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/smallstep/truststore v0.13.0 // indirect
-	golang.org/x/crypto v0.54.0 // indirect
-	golang.org/x/mod v0.38.0 // indirect
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
-	golang.org/x/tools v0.48.0 // indirect
+	golang.org/x/crypto v0.57.0 // indirect
+	golang.org/x/mod v0.41.0 // indirect
+	golang.org/x/net v0.59.0 // indirect
+	golang.org/x/sync v0.23.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/tools v0.51.0 // indirect
 	howett.net/plist v1.0.0 // indirect
 	modernc.org/libc v1.74.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
@@ -54,19 +54,25 @@ require (
 	webtyp.com/components v0.8.80 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.5 // indirect
+	webtyp.com/crud v0.0.20 // indirect
+	webtyp.com/crypto v0.0.33 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
+	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/escape v0.1.0 // indirect
+	webtyp.com/events v0.1.15 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
+	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.1 // indirect
 	webtyp.com/font v0.0.5 // indirect
 	webtyp.com/icons v0.0.42 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
-	webtyp.com/keyring v0.2.9 // indirect
+	webtyp.com/keyring v0.2.10 // indirect
 	webtyp.com/lang v0.1.22 // indirect
+	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
-	webtyp.com/sqlt v0.0.14 // indirect
-	webtyp.com/storage v0.1.19 // indirect
+	webtyp.com/securityevent v0.0.2 // indirect
+	webtyp.com/sqlt v0.0.21 // indirect
+	webtyp.com/storage v0.2.8 // indirect
 	webtyp.com/svg v0.3.43 // indirect
 	webtyp.com/time v0.6.7 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
