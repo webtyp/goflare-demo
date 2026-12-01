@@ -3,7 +3,7 @@ module webtyp.com/goflare-demo
 go 1.27.4
 
 require (
-	webtyp.com/cloudflare v0.0.94
+	webtyp.com/cloudflare v0.0.97
 	webtyp.com/css v0.4.34
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
