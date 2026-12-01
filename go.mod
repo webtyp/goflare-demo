@@ -11,7 +11,7 @@ require (
 	webtyp.com/fetch v0.1.33
 	webtyp.com/fmt v1.0.4
 	webtyp.com/form v0.4.77
-	webtyp.com/goflare v0.5.96
+	webtyp.com/goflare v0.5.97
 	webtyp.com/html v0.0.35
 	webtyp.com/input v0.2.8
 	webtyp.com/js v0.1.9
