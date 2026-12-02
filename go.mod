@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/cloudflare v0.0.97
-	webtyp.com/css v0.4.36
+	webtyp.com/css v0.4.37
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
 	webtyp.com/env v0.1.5
