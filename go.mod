@@ -8,7 +8,7 @@ require (
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
 	webtyp.com/env v0.1.5
-	webtyp.com/fetch v0.1.33
+	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.5
 	webtyp.com/form v0.4.77
 	webtyp.com/goflare v0.5.97
