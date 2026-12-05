@@ -12,7 +12,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/form v0.4.77
 	webtyp.com/goflare v0.5.97
-	webtyp.com/html v0.0.35
+	webtyp.com/html v0.0.36
 	webtyp.com/input v0.2.8
 	webtyp.com/js v0.1.11
 	webtyp.com/json v0.5.40
