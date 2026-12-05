@@ -13,7 +13,7 @@ require (
 	webtyp.com/form v0.4.85
 	webtyp.com/goflare v0.5.97
 	webtyp.com/html v0.0.36
-	webtyp.com/input v0.2.8
+	webtyp.com/input v0.2.9
 	webtyp.com/js v0.1.11
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.29
@@ -55,7 +55,7 @@ require (
 	webtyp.com/components v0.8.86 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.22 // indirect
+	webtyp.com/crud v0.0.23 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
@@ -63,7 +63,7 @@ require (
 	webtyp.com/events v0.1.15 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
-	webtyp.com/filetype v0.1.1 // indirect
+	webtyp.com/filetype v0.1.3 // indirect
 	webtyp.com/font v0.0.5 // indirect
 	webtyp.com/icons v0.0.47 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
