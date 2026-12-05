@@ -14,7 +14,7 @@ require (
 	webtyp.com/goflare v0.5.97
 	webtyp.com/html v0.0.35
 	webtyp.com/input v0.2.8
-	webtyp.com/js v0.1.9
+	webtyp.com/js v0.1.11
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.29
 	webtyp.com/orm v0.12.45
