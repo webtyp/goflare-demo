@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/cloudflare v0.0.97
-	webtyp.com/css v0.4.37
+	webtyp.com/css v0.4.38
 	webtyp.com/ddl v0.0.59
 	webtyp.com/dom v0.13.34
 	webtyp.com/env v0.1.5
@@ -49,6 +49,7 @@ require (
 	modernc.org/sqlite v1.54.0 // indirect
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
+	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/color v0.1.2 // indirect
 	webtyp.com/components v0.8.85 // indirect
