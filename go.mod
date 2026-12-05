@@ -16,7 +16,7 @@ require (
 	webtyp.com/input v0.2.9
 	webtyp.com/js v0.1.11
 	webtyp.com/json v0.5.40
-	webtyp.com/model v0.2.29
+	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.45
 	webtyp.com/router v0.5.13
 	webtyp.com/server v0.2.148
