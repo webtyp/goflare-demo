@@ -10,7 +10,7 @@ require (
 	webtyp.com/env v0.1.5
 	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.5
-	webtyp.com/form v0.4.87
+	webtyp.com/form v0.4.88
 	webtyp.com/goflare v0.5.121
 	webtyp.com/html v0.0.36
 	webtyp.com/input v0.2.9
