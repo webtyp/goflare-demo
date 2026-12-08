@@ -6,7 +6,7 @@ require (
 	webtyp.com/cloudflare v0.0.102
 	webtyp.com/css v0.4.39
 	webtyp.com/ddl v0.0.62
-	webtyp.com/dom v0.13.38
+	webtyp.com/dom v0.13.39
 	webtyp.com/env v0.1.5
 	webtyp.com/fetch v0.1.34
 	webtyp.com/fmt v1.0.5
