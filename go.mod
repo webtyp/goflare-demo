@@ -68,7 +68,7 @@ require (
 	webtyp.com/icons v0.0.55 // indirect
 	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
-	webtyp.com/keyring v0.2.10 // indirect
+	webtyp.com/keyring v0.2.11 // indirect
 	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
