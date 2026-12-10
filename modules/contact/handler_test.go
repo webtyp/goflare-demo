@@ -40,7 +40,8 @@ func TestContactCreate_Local(t *testing.T) {
 		t.Fatalf("db.Create: %v", err)
 	}
 
-	list, err := ReadAllContact(db.Query(&Contact{}).OrderBy("id").Desc())
+	var list ContactList
+	err = db.Query(&Contact{}).OrderBy("id").Desc().ReadList(&list)
 	if err != nil {
 		t.Fatalf("read all: %v", err)
 	}

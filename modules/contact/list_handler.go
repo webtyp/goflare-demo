@@ -12,7 +12,8 @@ func HandleList(db *orm.DB) router.HandlerFunc {
 		ctx.SetHeader("Access-Control-Allow-Origin", "*")
 
 		qb := db.Query(&Contact{}).OrderBy("id").Desc()
-		list, err := ReadAllContact(qb)
+		var list ContactList
+		err := qb.ReadList(&list)
 		if err != nil {
 			ctx.WriteStatus(502)
 			ctx.Write([]byte(`{"error":"db error"}`))

@@ -4,7 +4,6 @@ package contact
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 )
 
 type Contact struct {
@@ -49,6 +48,9 @@ func (m *Contact) Validate(action byte) error {
 	return model.ValidateFields(action, m)
 }
 
+func (*Contact) Allow() model.Action     { return ContactModel.Allow }
+func (*ContactList) Allow() model.Action { return ContactModel.Allow }
+
 var Contact_ = struct {
 	Id string
 	Nombre string
@@ -59,23 +61,6 @@ var Contact_ = struct {
 	Nombre: "nombre",
 	Email: "email",
 	Mensaje: "mensaje",
-}
-
-func ReadOneContact(qb *orm.QB, model *Contact) (*Contact, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllContact(qb *orm.QB) (ContactList, error) {
-	var results ContactList
-	err := qb.ReadAll(
-		func() model.Model { return &Contact{} },
-		func(m model.Model) { results = append(results, m.(*Contact)) },
-	)
-	return results, err
 }
 
 type EmailPayload struct {
